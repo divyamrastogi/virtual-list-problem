@@ -1,0 +1,5 @@
+{
+  "name": "message-list",
+  "private": true,
+  "scripts": { "test": "node starter/test.js 4" }
+}
